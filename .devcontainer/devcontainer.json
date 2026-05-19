@@ -1,0 +1,4 @@
+{
+"name": "Gemini-Space",
+"postStartCommand": "docker rm -f web-window || true && docker volume create neko-data && docker run -d --name web-window -p 8081:8080 -v neko-data:/home/neko --shm-size=2gb -e NEKO_PASSWORD=neko -e NEKO_PASSWORD_ADMIN=admin -e NEKO_SCREEN=1280x720@30 m1k1o/neko:firefox"
+}
